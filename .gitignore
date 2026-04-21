@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+checkpoints/
+data/shakespeare.txt
+.DS_Store
+.venv/
+.idea/
+.vscode/
+*.egg-info/
